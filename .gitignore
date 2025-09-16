@@ -1,0 +1,7 @@
+.venv
+
+medsig*
+NCT*
+medg*
+
+__pycache__
